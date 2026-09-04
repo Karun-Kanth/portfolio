@@ -1,0 +1,47 @@
+import { useCallback, useState } from 'react'
+import { profile } from './data/resume'
+import About from './components/About'
+import Achievements from './components/Achievements'
+import BootScreen from './components/BootScreen'
+import Contact from './components/Contact'
+import Hero from './components/Hero'
+import Media from './components/Media'
+import MeshCanvas from './components/MeshCanvas'
+import Nav from './components/Nav'
+import Pipeline from './components/Pipeline'
+import Projects from './components/Projects'
+import AILab from './components/AILab'
+import Skills from './components/Skills'
+import Terminal from './components/Terminal'
+
+export default function App() {
+  const [booted, setBooted] = useState(false)
+  const onDone = useCallback(() => setBooted(true), [])
+
+  return (
+    <>
+      <BootScreen onDone={onDone} />
+      <div className="atmosphere" aria-hidden />
+      <MeshCanvas />
+      <Nav />
+      <main style={{ opacity: booted ? 1 : 0, transition: 'opacity 0.5s ease' }}>
+        <Hero />
+        <Terminal />
+        <About />
+        <Pipeline />
+        <Skills />
+        <AILab />
+        <Media />
+        <Projects />
+        <Achievements />
+        <Contact />
+      </main>
+      <footer className="footer container">
+        <span>
+          © {new Date().getFullYear()} {profile.name}
+        </span>
+        <span className="mono">control-plane · status: online</span>
+      </footer>
+    </>
+  )
+}
