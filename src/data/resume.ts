@@ -19,6 +19,7 @@ export const profile = {
   recordTitle:
     'The most participants in an online generative AI hackathon',
   recordMeta: '53,199 participants · Cognizant (USA) · 13 August 2025',
+  photo: 'media/karun-profile.jpg',
 }
 
 export const competencies = [

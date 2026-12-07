@@ -16,20 +16,31 @@ export default function Hero() {
       </div>
 
       <div className="container hero-content">
-        <button
-          type="button"
-          className="hero-badge"
-          onClick={() => scrollToId('media')}
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M12 2l2.4 7.2H22l-6 4.8 2.4 7.2L12 16.4 5.6 21.2 8 14 2 9.2h7.6L12 2z" />
-          </svg>
-          {profile.record}
-        </button>
-        <h1 className="hero-name">
-          {profile.name}
-          <span>{profile.title}</span>
-        </h1>
+        <div className="hero-identity">
+          <img
+            src={mediaUrl(profile.photo)}
+            alt={profile.name}
+            className="hero-dp"
+            width={128}
+            height={128}
+          />
+          <div className="hero-identity-text">
+            <button
+              type="button"
+              className="hero-badge"
+              onClick={() => scrollToId('media')}
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M12 2l2.4 7.2H22l-6 4.8 2.4 7.2L12 16.4 5.6 21.2 8 14 2 9.2h7.6L12 2z" />
+              </svg>
+              {profile.record}
+            </button>
+            <h1 className="hero-name">
+              {profile.name}
+              <span>{profile.title}</span>
+            </h1>
+          </div>
+        </div>
         <p className="hero-headline">{profile.headline}</p>
         <p className="hero-record-line">{profile.recordMeta}</p>
         <div className="hero-actions">

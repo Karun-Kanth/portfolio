@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { profile } from '../data/resume'
+import { mediaUrl, profile } from '../data/resume'
 import { scrollToId } from '../hooks/useReveal'
 
 const links = [
@@ -50,7 +50,13 @@ export default function Nav() {
             window.scrollTo({ top: 0, behavior: 'smooth' })
           }}
         >
-          <span className="pulse" aria-hidden />
+          <img
+            src={mediaUrl(profile.photo)}
+            alt=""
+            className="nav-dp"
+            width={28}
+            height={28}
+          />
           {profile.shortName}
         </a>
 
