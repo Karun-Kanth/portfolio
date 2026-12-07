@@ -1,0 +1,15 @@
+# Lanka Karun Kanth — Portfolio
+
+> Cloud & DevOps Architect | Platform Engineering | DevSecOps | Guinness World Record Holder
+
+This site is the personal portfolio of Lanka Karun Kanth (Hyderabad), covering cloud architecture, platform engineering, CI/CD, infrastructure automation, DevSecOps, and AI-driven engineering.
+
+## Site
+- Home: https://karun-kanth.github.io/portfolio/
+- Contact: lankakarunkanth@gmail.com
+- LinkedIn: https://linkedin.com/in/lanka-karun-kanth
+
+## Highlights
+- 10+ years in cloud, DevOps, and enterprise delivery (Azure, AWS, Kubernetes, Terraform)
+- Guinness World Records participant — Cognizant generative AI hackathon (53,199 participants, 13 Aug 2025)
+- Tech Lead experience across DevOps platforms, CI/CD, and AI accelerators
