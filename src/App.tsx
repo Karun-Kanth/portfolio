@@ -37,10 +37,20 @@ export default function App() {
         <Contact />
       </main>
       <footer className="footer container">
-        <span>
-          © {new Date().getFullYear()} {profile.name}
-        </span>
-        <span className="mono">control-plane · status: online</span>
+        <div className="footer-meta">
+          <span>
+            © {new Date().getFullYear()} {profile.name}
+          </span>
+          <span className="mono">control-plane · status: online</span>
+        </div>
+        <iframe
+          src="https://karundata.com/badge?site=myportfolio-ixjt"
+          title="KarunData"
+          width={280}
+          height={96}
+          className="karundata-badge"
+          loading="lazy"
+        />
       </footer>
     </>
   )

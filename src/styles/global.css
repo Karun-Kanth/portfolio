@@ -1295,13 +1295,28 @@ ul {
   color: var(--text-dim);
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
+  align-items: center;
 }
 
 .footer .mono {
   font-family: var(--font-mono);
   font-size: 0.7rem;
+}
+
+.karundata-badge {
+  border: 0;
+  background: transparent;
+  max-width: 100%;
+  border-radius: var(--radius);
 }
 
 /* —— AI Lab —— */
