@@ -11,5 +11,5 @@ This site is the personal portfolio of Lanka Karun Kanth (Hyderabad), covering c
 
 ## Highlights
 - 10+ years in cloud, DevOps, and enterprise delivery (Azure, AWS, Kubernetes, Terraform)
-- Guinness World Records participant — Cognizant generative AI hackathon (53,199 participants, 13 Aug 2025)
+- Guinness World Record Holder — Cognizant Official Attempt
 - Tech Lead experience across DevOps platforms, CI/CD, and AI accelerators
