@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { projects } from '../data/resume'
+import { liveProducts, projects } from '../data/resume'
 import { Reveal } from '../hooks/useReveal'
 
 export default function Projects() {
@@ -9,12 +9,57 @@ export default function Projects() {
     <section className="section" id="projects">
       <div className="container">
         <Reveal>
-          <p className="section-label">Innovation & builds</p>
-          <h2 className="section-title">Independent projects & learnings</h2>
+          <p className="section-label">Products & builds</p>
+          <h2 className="section-title">Live products & independent work</h2>
           <p className="section-lede">
-            Platform, GenAI, and internal product builds — expand cards for contributions and
-            takeaways. Deep dive lives in AI Lab.
+            Shipped products with public links — plus platform, GenAI, and internal builds.
+            Expand cards for contributions and takeaways.
           </p>
+        </Reveal>
+
+        <Reveal>
+          <div className="live-products">
+            {liveProducts.map((product) => (
+              <article key={product.id} className="live-product">
+                <div className="live-product-top">
+                  <span className="project-status live">live</span>
+                  <a
+                    href={product.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="live-product-link"
+                  >
+                    {product.url.replace(/^https?:\/\//, '')} ↗
+                  </a>
+                </div>
+                <h3>{product.name}</h3>
+                <p className="live-product-tagline">{product.tagline}</p>
+                <p>{product.summary}</p>
+                <div className="project-stack">
+                  {product.stack.map((s) => (
+                    <span key={s}>{s}</span>
+                  ))}
+                </div>
+                <a
+                  href={product.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn btn-ghost live-product-cta"
+                >
+                  Visit {product.name}
+                </a>
+              </article>
+            ))}
+          </div>
+        </Reveal>
+
+        <Reveal>
+          <p className="section-label" style={{ marginTop: '3rem' }}>
+            Innovation backlog
+          </p>
+          <h3 className="section-title" style={{ fontSize: '1.5rem' }}>
+            Accelerators & experiments
+          </h3>
         </Reveal>
 
         <div className="projects-grid">

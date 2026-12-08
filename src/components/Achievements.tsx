@@ -1,4 +1,4 @@
-import { achievements, mediaItems, mediaUrl, profile } from '../data/resume'
+import { achievements, mediaItems, mediaUrl } from '../data/resume'
 import { Reveal, scrollToId } from '../hooks/useReveal'
 
 const gwr = mediaItems.find((m) => m.id === 'gwr-certificate')!
@@ -29,7 +29,6 @@ export default function Achievements() {
               <span className="achieve-gwr-label">Official Attempt · Guinness World Records</span>
               <h3>{achievements[0].title}</h3>
               <p>{achievements[0].detail}</p>
-              <span className="achieve-gwr-meta">{profile.recordMeta}</span>
               <span className="project-expand">View in Media →</span>
             </div>
           </button>

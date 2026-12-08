@@ -29,10 +29,8 @@ export default function About() {
                 <div className="stat-label">Interviews conducted at Cognizant</div>
               </div>
               <div className="stat">
-                <div className="stat-value">53K+</div>
-                <div className="stat-label">
-                  Guinness World Records — generative AI hackathon with Cognizant
-                </div>
+                <div className="stat-value">GWR</div>
+                <div className="stat-label">Guinness World Record Holder</div>
               </div>
             </div>
           </Reveal>

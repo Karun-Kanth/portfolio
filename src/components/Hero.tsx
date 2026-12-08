@@ -6,13 +6,16 @@ const gwr = mediaItems.find((m) => m.id === 'gwr-certificate')!
 export default function Hero() {
   return (
     <section className="hero" id="top">
-      <div className="hero-media" aria-hidden>
+      <div className="hero-media">
         <img
           src={mediaUrl(gwr.src)}
-          alt=""
+          alt="Guinness World Records certificate for Lanka Karun Kanth"
           className="hero-media-img"
+          width={1200}
+          height={800}
+          decoding="async"
         />
-        <div className="hero-media-veil" />
+        <div className="hero-media-veil" aria-hidden />
       </div>
 
       <div className="container hero-content">
@@ -42,7 +45,6 @@ export default function Hero() {
           </div>
         </div>
         <p className="hero-headline">{profile.headline}</p>
-        <p className="hero-record-line">{profile.recordMeta}</p>
         <div className="hero-actions">
           <a
             href="#media"

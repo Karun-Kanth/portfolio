@@ -52,9 +52,9 @@ export default function Media() {
 
         <Reveal>
           <p className="media-footnote">
-            <strong>{profile.recordTitle}</strong>
+            <strong>{profile.record}</strong>
             <br />
-            {profile.recordMeta} — {profile.recordDetail}
+            Official Guinness World Records certificate and Official Attempt medal.
           </p>
         </Reveal>
       </div>

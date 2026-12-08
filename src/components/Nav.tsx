@@ -9,6 +9,7 @@ const links = [
   { id: 'ai', label: 'AI Lab' },
   { id: 'media', label: 'Media' },
   { id: 'projects', label: 'Projects' },
+  { id: 'build', label: 'Build' },
   { id: 'achievements', label: 'Wins' },
 ]
 

@@ -14,11 +14,7 @@ export const profile = {
   linkedinHandle: 'lanka-karun-kanth',
   years: '10+',
   record: 'Guinness World Record Holder',
-  recordDetail:
-    'Took part in Cognizant’s Guinness World Records™ title — the most participants in an online generative AI hackathon (53,199), achieved 13 August 2025.',
-  recordTitle:
-    'The most participants in an online generative AI hackathon',
-  recordMeta: '53,199 participants · Cognizant (USA) · 13 August 2025',
+  recordDetail: 'Guinness World Record Holder — Cognizant Official Attempt.',
   photo: 'media/karun-profile.jpg',
 }
 
@@ -47,7 +43,7 @@ export const achievements = [
   {
     title: 'Guinness World Record',
     detail:
-      'Took part in Cognizant’s Guinness World Records™ title: the most participants in an online generative AI hackathon is 53,199 (USA, 13 August 2025).',
+      'Recognized participant in Cognizant’s Guinness World Records™ Official Attempt.',
     highlight: true,
   },
   {
@@ -371,6 +367,54 @@ export const experiences: Experience[] = [
   },
 ]
 
+export type LiveProduct = {
+  id: string
+  name: string
+  url: string
+  tagline: string
+  summary: string
+  stack: string[]
+}
+
+export const liveProducts: LiveProduct[] = [
+  {
+    id: 'triploops',
+    name: 'Triploops',
+    url: 'https://triploops.com',
+    tagline: 'Group travel, one connected trip',
+    summary:
+      'Itinerary planner for crews — shared plans, maps, convoy chat, gang calls, live location, and trip photo albums so coordination stays in one place.',
+    stack: ['Travel', 'Realtime', 'Community', 'PWA'],
+  },
+  {
+    id: 'grovvith',
+    name: 'Grovvith',
+    url: 'https://grovvith.com',
+    tagline: 'Local business growth platform',
+    summary:
+      'Referral, loyalty, CRM, POS, website builder, and Grovi AI for salons and neighbourhood shops — WhatsApp claim links and nearby offers included.',
+    stack: ['SaaS', 'AI', 'CRM', 'Referrals', 'PWA'],
+  },
+  {
+    id: 'bubsup',
+    name: 'Bubsup',
+    url: 'https://bubsup.com',
+    tagline: 'Your circle · little bubble lagoon',
+    summary:
+      'Social micro-moments app — throw bubbles to friends or pools, splash together, and keep small interactions playful without surprise voice playback.',
+    stack: ['Social', 'Realtime', 'Mobile-first', 'PWA'],
+  },
+  {
+    id: 'karundata',
+    name: 'KarunData',
+    url: 'https://karundata.com',
+    tagline: 'Privacy-friendly site analytics',
+    summary:
+      'Global traffic analytics — live visitors, locations, and devices in one dashboard, with embeddable scripts and badges for portfolio and product sites.',
+    stack: ['Analytics', 'Privacy', 'Dashboards', 'PWA'],
+  },
+]
+
 export type Project = {
   id: string
   name: string
@@ -378,6 +422,7 @@ export type Project = {
   summary: string
   learnings: string[]
   status: 'concept' | 'built' | 'live'
+  url?: string
 }
 
 export const projects: Project[] = [
@@ -482,7 +527,7 @@ export const mediaItems: MediaItem[] = [
     src: 'media/guinness-world-record.png',
     title: 'Guinness World Records Certificate',
     caption:
-      'LANKA KARUN KANTH — Official Attempt medal & certificate. Most participants in an online generative AI hackathon: 53,199 — Cognizant (USA), 13 August 2025.',
+      'LANKA KARUN KANTH — Official Attempt medal & Guinness World Records certificate.',
     featured: true,
   },
 ]
@@ -498,64 +543,63 @@ export const terminalCommands: Record<
 > = {
   help: {
     output: [
-      'Available commands:',
-      '  whoami      — identity & focus',
-      '  skills      — jump to tech stack',
-      '  experience  — career pipeline',
-      '  ai          — AI lab & learning scores',
-      '  media       — certificates & gallery',
-      '  projects    — innovation work',
-      '  achieve     — awards & recognition',
-      '  contact     — get in touch',
-      '  clear       — clear terminal',
-      '  deploy      — easter egg',
+      'I can take you around this site:',
+      '  whoami / about — profile',
+      '  skills         — tech stack',
+      '  experience     — career pipeline',
+      '  ai             — AI lab',
+      '  media          — certificates',
+      '  projects       — live products',
+      '  build          — share an idea',
+      '  achieve        — awards',
+      '  contact        — get in touch',
+      '  deploy         — fun easter egg',
+      '  clear / close  — reset or dismiss',
     ],
   },
   whoami: {
     output: [
-      'Lanka Karun Kanth',
-      'Cloud & DevOps Architect | Platform Engineering',
-      'Guinness World Record Holder · Hyderabad',
-      '10+ years · Azure · AWS · Kubernetes · Terraform · DevSecOps',
+      'Lanka Karun Kanth — Cloud & DevOps Architect.',
+      'Taking you to About…',
     ],
     action: 'about',
   },
+  about: {
+    output: ['Opening profile…'],
+    action: 'about',
+  },
   skills: {
-    output: ['Routing to /skills …', 'Loading architecture topology…'],
+    output: ['Routing to skills…'],
     action: 'skills',
   },
   experience: {
-    output: ['Opening career pipeline stages…'],
+    output: ['Opening career pipeline…'],
     action: 'pipeline',
   },
   ai: {
-    output: [
-      'Opening AI lab…',
-      'Cognitive accelerator · RAG · LLM · agentic foundations · n8n',
-    ],
+    output: ['Opening AI lab…'],
     action: 'ai',
   },
   media: {
-    output: [
-      'Opening media gallery…',
-      'Guinness World Records certificate · Official Attempt',
-    ],
+    output: ['Opening media gallery…'],
     action: 'media',
   },
   projects: {
-    output: ['Fetching innovation projects…'],
+    output: ['Opening live products & projects…'],
     action: 'projects',
   },
+  build: {
+    output: ['Opening Build together — share your idea…'],
+    action: 'build',
+  },
   achieve: {
-    output: ['Loading achievements…', '★ Guinness World Record · Vibe-Coding'],
+    output: ['Opening achievements…'],
     action: 'achievements',
   },
   contact: {
     output: [
-      'email:    lankakarunkanth@gmail.com',
-      'phone:    +91 8008615666',
-      'linkedin: linkedin.com/in/lanka-karun-kanth',
-      'location: Hyderabad',
+      'email: lankakarunkanth@gmail.com',
+      'Taking you to Contact…',
     ],
     action: 'contact',
   },
@@ -564,10 +608,8 @@ export const terminalCommands: Record<
       '[✓] lint',
       '[✓] build',
       '[✓] security scan',
-      '[✓] infra plan',
       '[✓] deploy → production',
-      '',
-      'Platform online. Welcome to the control plane.',
+      'All green. You’re already on the live site.',
     ],
   },
   clear: {
